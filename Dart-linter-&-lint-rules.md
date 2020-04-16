@@ -103,7 +103,7 @@ copy-paste from the README.md:
   - `: false` or `: true` after the rule toggles it to be disabled vs included
   - you cannot mix the YAML list syntax with the YAML dictionary syntax
 
-4. If you added `pedantic` as a normal dependency, you can now also include it in a file. One of the interesting functions is `unawaited()`, which you can use to wrap around any code in an `async` function that you do not need to `await` for. This signals to the linter that you have not simply forgotten the `await` keyword.
+4. If you added `pedantic` as a normal dependency, you can now also include it in your code. One of the interesting functions is `unawaited()`, which you can use to wrap around any code in an `async` function that you do not need to `await` for. This signals to the linter that you have not simply forgotten the `await` keyword.
 
 #### Sources
 
