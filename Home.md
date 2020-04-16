@@ -2,4 +2,4 @@
 
 ## Notes & how-tos
 
-- [Dart linter & lint rules]()
+- [Dart linter & lint rules](./how-tos/Dart-linter-&-lint-rules.md)
