@@ -1,13 +1,13 @@
 ## Setting up the `analysis_options.yaml` file
 
-Linting is a lot easier to get started with at the beginning of a project. If you want to apply lint rules to an existing code base, you can add all the existing rules manually in `analysis_options.yaml`, comment them all out and then uncomment them in small batches. Simply run `flutter analysis` before committing.
+Linting is a lot easier to get started with at the beginning of a project. If you want to apply lint rules to an existing code base, you can manually add all the rules you would like to implement in `analysis_options.yaml`, comment them all out and then uncomment them in small batches. Simply run `flutter analysis` before committing.
 
 1. At the root of the project, next to `pubspec.yaml`, create a new file `analysis_options.yaml`.
-2. Copy the contents from the raw file here in the [Flutter repo](https://github.com/flutter/flutter/blob/master/analysis_options.yaml)
+2. To use the rules currently used by the Flutter team, copy the contents from the [raw](https://raw.githubusercontent.com/flutter/flutter/master/analysis_options.yaml) analysis file in the [Flutter repo](https://github.com/flutter/flutter/blob/master/analysis_options.yaml)
 3. To keep flagging TODO comments, set `errors: todo: info` (rather than `ignore` or `warning`)
 4. You can turn off `strong-mode` by setting `implicit-dynamic` to `true`. This assumes that when type isn't specified, it's implicitly dynamic, and you should definitely do this if you like type inference.
 5. Comment out the rules you don't want to check for right now. Note that just because there's a rule for something, you might not want to use it! Some are actually in conflict with each other, or are in conflict with _Effective Dart_'s dos-and-don'ts, or haven't been tested yet. Some cause too many false positives.
-6. Run `flutter analysis` or simply save the `analysis_options.yaml` file
+6. Run `flutter analysis` or simply save the `analysis_options.yaml` file and your IDE will take care of the rest.
 
 But how do you decide *which* lint rules to enforce? 🤔
 
